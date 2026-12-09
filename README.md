@@ -3,7 +3,7 @@
 <picture>
   <source srcset="docs/static/img/logo-white.svg" media="(prefers-color-scheme: dark)">
   <source srcset="docs/static/img/logo.svg" media="(prefers-color-scheme: light)">
-  <img src="docs/static/img/logo.svg" alt="Domyn" height="60">
+  <img src="docs/static/img/logo.svg" alt="Domyn" height="90">
 </picture>
 
 A fast and secure agent harness that gets real work done on your computer, with you in control.
